@@ -1770,14 +1770,21 @@ button:disabled {
 
 @media (max-width: 760px) {
   .topbar-inner {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     padding: 6px 12px;
     gap: 6px 8px;
   }
+  #play-hub-online-badge {
+    display: none !important;
+  }
   .topbar-left {
+    order: -1;
     gap: 6px;
+    margin-right: auto;
   }
   .hub-back-link {
+    order: -2;
+    margin-left: 0 !important;
     width: 30px;
     min-width: 30px;
     height: 30px;
