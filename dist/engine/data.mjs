@@ -5,21 +5,21 @@ export const GEM_COLORS = ['white', 'blue', 'green', 'red', 'black'];
 export const ALL_TOKENS = ['white', 'blue', 'green', 'red', 'black', 'gold'];
 
 export const GEM_INFO = {
-  white: { id: 'white', nameZh: '钻石', nameEn: 'Diamond', shortZh: '白', image: './assets/tokens/white.jpg' },
-  blue:  { id: 'blue',  nameZh: '蓝宝石', nameEn: 'Sapphire', shortZh: '蓝', image: './assets/tokens/blue.jpg' },
-  green: { id: 'green', nameZh: '祖母绿', nameEn: 'Emerald', shortZh: '绿', image: './assets/tokens/green.jpg' },
-  red:   { id: 'red',   nameZh: '红宝石', nameEn: 'Ruby', shortZh: '红', image: './assets/tokens/red.jpg' },
-  black: { id: 'black', nameZh: '玛瑙', nameEn: 'Onyx', shortZh: '黑', image: './assets/tokens/black.jpg' },
-  gold:  { id: 'gold',  nameZh: '黄金', nameEn: 'Gold', shortZh: '金', image: './assets/tokens/gold.jpg' },
+  white: { id: 'white', nameZh: '钻石', nameEn: 'Diamond', shortZh: '白', image: './assets/tokens/white.webp' },
+  blue:  { id: 'blue',  nameZh: '蓝宝石', nameEn: 'Sapphire', shortZh: '蓝', image: './assets/tokens/blue.webp' },
+  green: { id: 'green', nameZh: '祖母绿', nameEn: 'Emerald', shortZh: '绿', image: './assets/tokens/green.webp' },
+  red:   { id: 'red',   nameZh: '红宝石', nameEn: 'Ruby', shortZh: '红', image: './assets/tokens/red.webp' },
+  black: { id: 'black', nameZh: '玛瑙', nameEn: 'Onyx', shortZh: '黑', image: './assets/tokens/black.webp' },
+  gold:  { id: 'gold',  nameZh: '黄金', nameEn: 'Gold', shortZh: '金', image: './assets/tokens/gold.webp' },
 };
 
 export const DECK_BACKS = {
-  1: './assets/backs/tier1.jpg',
-  2: './assets/backs/tier2.jpg',
-  3: './assets/backs/tier3.jpg',
-  orient1: './assets/backs/orient1.jpg',
-  orient2: './assets/backs/orient2.jpg',
-  orient3: './assets/backs/orient3.jpg',
+  1: './assets/backs/tier1.webp',
+  2: './assets/backs/tier2.webp',
+  3: './assets/backs/tier3.webp',
+  orient1: './assets/backs/orient1.webp',
+  orient2: './assets/backs/orient2.webp',
+  orient3: './assets/backs/orient3.webp',
 };
 
 export const CARDS = [
@@ -35,7 +35,7 @@ export const CARDS = [
     "cost": {
       "green": 4
     },
-    "image": "./assets/cards/01.jpg"
+    "image": "./assets/cards/01.webp"
   },
   {
     "id": "02",
@@ -49,7 +49,7 @@ export const CARDS = [
     "cost": {
       "red": 4
     },
-    "image": "./assets/cards/02.jpg"
+    "image": "./assets/cards/02.webp"
   },
   {
     "id": "03",
@@ -63,7 +63,7 @@ export const CARDS = [
     "cost": {
       "black": 4
     },
-    "image": "./assets/cards/03.jpg"
+    "image": "./assets/cards/03.webp"
   },
   {
     "id": "04",
@@ -77,7 +77,7 @@ export const CARDS = [
     "cost": {
       "white": 4
     },
-    "image": "./assets/cards/04.jpg"
+    "image": "./assets/cards/04.webp"
   },
   {
     "id": "05",
@@ -91,7 +91,7 @@ export const CARDS = [
     "cost": {
       "blue": 4
     },
-    "image": "./assets/cards/05.jpg"
+    "image": "./assets/cards/05.webp"
   },
   {
     "id": "06",
@@ -107,7 +107,7 @@ export const CARDS = [
       "blue": 1,
       "black": 1
     },
-    "image": "./assets/cards/06.jpg"
+    "image": "./assets/cards/06.webp"
   },
   {
     "id": "07",
@@ -123,7 +123,7 @@ export const CARDS = [
       "green": 3,
       "red": 1
     },
-    "image": "./assets/cards/07.jpg"
+    "image": "./assets/cards/07.webp"
   },
   {
     "id": "08",
@@ -139,7 +139,7 @@ export const CARDS = [
       "blue": 3,
       "green": 1
     },
-    "image": "./assets/cards/08.jpg"
+    "image": "./assets/cards/08.webp"
   },
   {
     "id": "09",
@@ -155,7 +155,7 @@ export const CARDS = [
       "red": 1,
       "black": 3
     },
-    "image": "./assets/cards/09.jpg"
+    "image": "./assets/cards/09.webp"
   },
   {
     "id": "010",
@@ -171,7 +171,7 @@ export const CARDS = [
       "red": 3,
       "black": 1
     },
-    "image": "./assets/cards/010.jpg"
+    "image": "./assets/cards/010.webp"
   },
   {
     "id": "011",
@@ -185,7 +185,7 @@ export const CARDS = [
     "cost": {
       "blue": 3
     },
-    "image": "./assets/cards/011.jpg"
+    "image": "./assets/cards/011.webp"
   },
   {
     "id": "012",
@@ -199,7 +199,7 @@ export const CARDS = [
     "cost": {
       "black": 3
     },
-    "image": "./assets/cards/012.jpg"
+    "image": "./assets/cards/012.webp"
   },
   {
     "id": "013",
@@ -213,7 +213,7 @@ export const CARDS = [
     "cost": {
       "red": 3
     },
-    "image": "./assets/cards/013.jpg"
+    "image": "./assets/cards/013.webp"
   },
   {
     "id": "014",
@@ -227,7 +227,7 @@ export const CARDS = [
     "cost": {
       "white": 3
     },
-    "image": "./assets/cards/014.jpg"
+    "image": "./assets/cards/014.webp"
   },
   {
     "id": "015",
@@ -241,7 +241,7 @@ export const CARDS = [
     "cost": {
       "green": 3
     },
-    "image": "./assets/cards/015.jpg"
+    "image": "./assets/cards/015.webp"
   },
   {
     "id": "016",
@@ -257,7 +257,7 @@ export const CARDS = [
       "green": 2,
       "black": 1
     },
-    "image": "./assets/cards/016.jpg"
+    "image": "./assets/cards/016.webp"
   },
   {
     "id": "017",
@@ -273,7 +273,7 @@ export const CARDS = [
       "green": 2,
       "red": 2
     },
-    "image": "./assets/cards/017.jpg"
+    "image": "./assets/cards/017.webp"
   },
   {
     "id": "018",
@@ -289,7 +289,7 @@ export const CARDS = [
       "red": 2,
       "black": 2
     },
-    "image": "./assets/cards/018.jpg"
+    "image": "./assets/cards/018.webp"
   },
   {
     "id": "019",
@@ -305,7 +305,7 @@ export const CARDS = [
       "green": 1,
       "black": 2
     },
-    "image": "./assets/cards/019.jpg"
+    "image": "./assets/cards/019.webp"
   },
   {
     "id": "020",
@@ -321,7 +321,7 @@ export const CARDS = [
       "blue": 2,
       "red": 1
     },
-    "image": "./assets/cards/020.jpg"
+    "image": "./assets/cards/020.webp"
   },
   {
     "id": "021",
@@ -336,7 +336,7 @@ export const CARDS = [
       "blue": 2,
       "black": 2
     },
-    "image": "./assets/cards/021.jpg"
+    "image": "./assets/cards/021.webp"
   },
   {
     "id": "022",
@@ -351,7 +351,7 @@ export const CARDS = [
       "green": 2,
       "black": 2
     },
-    "image": "./assets/cards/022.jpg"
+    "image": "./assets/cards/022.webp"
   },
   {
     "id": "023",
@@ -366,7 +366,7 @@ export const CARDS = [
       "blue": 2,
       "red": 2
     },
-    "image": "./assets/cards/023.jpg"
+    "image": "./assets/cards/023.webp"
   },
   {
     "id": "024",
@@ -381,7 +381,7 @@ export const CARDS = [
       "white": 2,
       "red": 2
     },
-    "image": "./assets/cards/024.jpg"
+    "image": "./assets/cards/024.webp"
   },
   {
     "id": "025",
@@ -396,7 +396,7 @@ export const CARDS = [
       "white": 2,
       "green": 2
     },
-    "image": "./assets/cards/025.jpg"
+    "image": "./assets/cards/025.webp"
   },
   {
     "id": "026",
@@ -413,7 +413,7 @@ export const CARDS = [
       "red": 1,
       "black": 1
     },
-    "image": "./assets/cards/026.jpg"
+    "image": "./assets/cards/026.webp"
   },
   {
     "id": "027",
@@ -430,7 +430,7 @@ export const CARDS = [
       "red": 2,
       "black": 1
     },
-    "image": "./assets/cards/027.jpg"
+    "image": "./assets/cards/027.webp"
   },
   {
     "id": "028",
@@ -447,7 +447,7 @@ export const CARDS = [
       "red": 1,
       "black": 2
     },
-    "image": "./assets/cards/028.jpg"
+    "image": "./assets/cards/028.webp"
   },
   {
     "id": "029",
@@ -464,7 +464,7 @@ export const CARDS = [
       "green": 1,
       "black": 1
     },
-    "image": "./assets/cards/029.jpg"
+    "image": "./assets/cards/029.webp"
   },
   {
     "id": "030",
@@ -481,7 +481,7 @@ export const CARDS = [
       "green": 1,
       "red": 1
     },
-    "image": "./assets/cards/030.jpg"
+    "image": "./assets/cards/030.webp"
   },
   {
     "id": "031",
@@ -496,7 +496,7 @@ export const CARDS = [
       "red": 2,
       "black": 1
     },
-    "image": "./assets/cards/031.jpg"
+    "image": "./assets/cards/031.webp"
   },
   {
     "id": "032",
@@ -511,7 +511,7 @@ export const CARDS = [
       "white": 1,
       "black": 2
     },
-    "image": "./assets/cards/032.jpg"
+    "image": "./assets/cards/032.webp"
   },
   {
     "id": "033",
@@ -526,7 +526,7 @@ export const CARDS = [
       "white": 2,
       "blue": 1
     },
-    "image": "./assets/cards/033.jpg"
+    "image": "./assets/cards/033.webp"
   },
   {
     "id": "034",
@@ -541,7 +541,7 @@ export const CARDS = [
       "blue": 2,
       "green": 1
     },
-    "image": "./assets/cards/034.jpg"
+    "image": "./assets/cards/034.webp"
   },
   {
     "id": "035",
@@ -556,7 +556,7 @@ export const CARDS = [
       "green": 2,
       "red": 1
     },
-    "image": "./assets/cards/035.jpg"
+    "image": "./assets/cards/035.webp"
   },
   {
     "id": "036",
@@ -573,7 +573,7 @@ export const CARDS = [
       "red": 1,
       "black": 1
     },
-    "image": "./assets/cards/036.jpg"
+    "image": "./assets/cards/036.webp"
   },
   {
     "id": "037",
@@ -590,7 +590,7 @@ export const CARDS = [
       "red": 1,
       "black": 1
     },
-    "image": "./assets/cards/037.jpg"
+    "image": "./assets/cards/037.webp"
   },
   {
     "id": "038",
@@ -607,7 +607,7 @@ export const CARDS = [
       "red": 1,
       "black": 1
     },
-    "image": "./assets/cards/038.jpg"
+    "image": "./assets/cards/038.webp"
   },
   {
     "id": "039",
@@ -624,7 +624,7 @@ export const CARDS = [
       "green": 1,
       "black": 1
     },
-    "image": "./assets/cards/039.jpg"
+    "image": "./assets/cards/039.webp"
   },
   {
     "id": "040",
@@ -641,7 +641,7 @@ export const CARDS = [
       "green": 1,
       "red": 1
     },
-    "image": "./assets/cards/040.jpg"
+    "image": "./assets/cards/040.webp"
   },
   {
     "id": "041",
@@ -657,7 +657,7 @@ export const CARDS = [
       "red": 2,
       "black": 2
     },
-    "image": "./assets/cards/041.jpg"
+    "image": "./assets/cards/041.webp"
   },
   {
     "id": "042",
@@ -673,7 +673,7 @@ export const CARDS = [
       "green": 2,
       "red": 3
     },
-    "image": "./assets/cards/042.jpg"
+    "image": "./assets/cards/042.webp"
   },
   {
     "id": "043",
@@ -689,7 +689,7 @@ export const CARDS = [
       "blue": 3,
       "black": 2
     },
-    "image": "./assets/cards/043.jpg"
+    "image": "./assets/cards/043.webp"
   },
   {
     "id": "044",
@@ -705,7 +705,7 @@ export const CARDS = [
       "red": 2,
       "black": 3
     },
-    "image": "./assets/cards/044.jpg"
+    "image": "./assets/cards/044.webp"
   },
   {
     "id": "045",
@@ -721,7 +721,7 @@ export const CARDS = [
       "blue": 2,
       "green": 2
     },
-    "image": "./assets/cards/045.jpg"
+    "image": "./assets/cards/045.webp"
   },
   {
     "id": "046",
@@ -737,7 +737,7 @@ export const CARDS = [
       "blue": 3,
       "red": 3
     },
-    "image": "./assets/cards/046.jpg"
+    "image": "./assets/cards/046.webp"
   },
   {
     "id": "047",
@@ -753,7 +753,7 @@ export const CARDS = [
       "green": 3,
       "black": 3
     },
-    "image": "./assets/cards/047.jpg"
+    "image": "./assets/cards/047.webp"
   },
   {
     "id": "048",
@@ -769,7 +769,7 @@ export const CARDS = [
       "green": 2,
       "red": 3
     },
-    "image": "./assets/cards/048.jpg"
+    "image": "./assets/cards/048.webp"
   },
   {
     "id": "049",
@@ -785,7 +785,7 @@ export const CARDS = [
       "red": 2,
       "black": 3
     },
-    "image": "./assets/cards/049.jpg"
+    "image": "./assets/cards/049.webp"
   },
   {
     "id": "050",
@@ -801,7 +801,7 @@ export const CARDS = [
       "green": 3,
       "black": 2
     },
-    "image": "./assets/cards/050.jpg"
+    "image": "./assets/cards/050.webp"
   },
   {
     "id": "051",
@@ -815,7 +815,7 @@ export const CARDS = [
     "cost": {
       "white": 6
     },
-    "image": "./assets/cards/051.jpg"
+    "image": "./assets/cards/051.webp"
   },
   {
     "id": "052",
@@ -829,7 +829,7 @@ export const CARDS = [
     "cost": {
       "blue": 6
     },
-    "image": "./assets/cards/052.jpg"
+    "image": "./assets/cards/052.webp"
   },
   {
     "id": "053",
@@ -843,7 +843,7 @@ export const CARDS = [
     "cost": {
       "green": 6
     },
-    "image": "./assets/cards/053.jpg"
+    "image": "./assets/cards/053.webp"
   },
   {
     "id": "054",
@@ -857,7 +857,7 @@ export const CARDS = [
     "cost": {
       "red": 6
     },
-    "image": "./assets/cards/054.jpg"
+    "image": "./assets/cards/054.webp"
   },
   {
     "id": "055",
@@ -871,7 +871,7 @@ export const CARDS = [
     "cost": {
       "black": 6
     },
-    "image": "./assets/cards/055.jpg"
+    "image": "./assets/cards/055.webp"
   },
   {
     "id": "056",
@@ -887,7 +887,7 @@ export const CARDS = [
       "red": 4,
       "black": 2
     },
-    "image": "./assets/cards/056.jpg"
+    "image": "./assets/cards/056.webp"
   },
   {
     "id": "057",
@@ -903,7 +903,7 @@ export const CARDS = [
       "red": 1,
       "black": 4
     },
-    "image": "./assets/cards/057.jpg"
+    "image": "./assets/cards/057.webp"
   },
   {
     "id": "058",
@@ -919,7 +919,7 @@ export const CARDS = [
       "blue": 2,
       "black": 1
     },
-    "image": "./assets/cards/058.jpg"
+    "image": "./assets/cards/058.webp"
   },
   {
     "id": "059",
@@ -935,7 +935,7 @@ export const CARDS = [
       "blue": 4,
       "green": 2
     },
-    "image": "./assets/cards/059.jpg"
+    "image": "./assets/cards/059.webp"
   },
   {
     "id": "060",
@@ -951,7 +951,7 @@ export const CARDS = [
       "green": 4,
       "red": 2
     },
-    "image": "./assets/cards/060.jpg"
+    "image": "./assets/cards/060.webp"
   },
   {
     "id": "061",
@@ -965,7 +965,7 @@ export const CARDS = [
     "cost": {
       "red": 5
     },
-    "image": "./assets/cards/061.jpg"
+    "image": "./assets/cards/061.webp"
   },
   {
     "id": "062",
@@ -979,7 +979,7 @@ export const CARDS = [
     "cost": {
       "blue": 5
     },
-    "image": "./assets/cards/062.jpg"
+    "image": "./assets/cards/062.webp"
   },
   {
     "id": "063",
@@ -993,7 +993,7 @@ export const CARDS = [
     "cost": {
       "green": 5
     },
-    "image": "./assets/cards/063.jpg"
+    "image": "./assets/cards/063.webp"
   },
   {
     "id": "064",
@@ -1007,7 +1007,7 @@ export const CARDS = [
     "cost": {
       "black": 5
     },
-    "image": "./assets/cards/064.jpg"
+    "image": "./assets/cards/064.webp"
   },
   {
     "id": "065",
@@ -1021,7 +1021,7 @@ export const CARDS = [
     "cost": {
       "white": 5
     },
-    "image": "./assets/cards/065.jpg"
+    "image": "./assets/cards/065.webp"
   },
   {
     "id": "066",
@@ -1036,7 +1036,7 @@ export const CARDS = [
       "red": 5,
       "black": 3
     },
-    "image": "./assets/cards/066.jpg"
+    "image": "./assets/cards/066.webp"
   },
   {
     "id": "067",
@@ -1051,7 +1051,7 @@ export const CARDS = [
       "white": 5,
       "blue": 3
     },
-    "image": "./assets/cards/067.jpg"
+    "image": "./assets/cards/067.webp"
   },
   {
     "id": "068",
@@ -1066,7 +1066,7 @@ export const CARDS = [
       "blue": 5,
       "green": 3
     },
-    "image": "./assets/cards/068.jpg"
+    "image": "./assets/cards/068.webp"
   },
   {
     "id": "069",
@@ -1081,7 +1081,7 @@ export const CARDS = [
       "white": 3,
       "black": 5
     },
-    "image": "./assets/cards/069.jpg"
+    "image": "./assets/cards/069.webp"
   },
   {
     "id": "070",
@@ -1096,7 +1096,7 @@ export const CARDS = [
       "green": 5,
       "red": 3
     },
-    "image": "./assets/cards/070.jpg"
+    "image": "./assets/cards/070.webp"
   },
   {
     "id": "071",
@@ -1113,7 +1113,7 @@ export const CARDS = [
       "red": 5,
       "black": 3
     },
-    "image": "./assets/cards/071.jpg"
+    "image": "./assets/cards/071.webp"
   },
   {
     "id": "072",
@@ -1130,7 +1130,7 @@ export const CARDS = [
       "red": 3,
       "black": 5
     },
-    "image": "./assets/cards/072.jpg"
+    "image": "./assets/cards/072.webp"
   },
   {
     "id": "073",
@@ -1147,7 +1147,7 @@ export const CARDS = [
       "red": 3,
       "black": 3
     },
-    "image": "./assets/cards/073.jpg"
+    "image": "./assets/cards/073.webp"
   },
   {
     "id": "074",
@@ -1164,7 +1164,7 @@ export const CARDS = [
       "green": 3,
       "black": 3
     },
-    "image": "./assets/cards/074.jpg"
+    "image": "./assets/cards/074.webp"
   },
   {
     "id": "075",
@@ -1181,7 +1181,7 @@ export const CARDS = [
       "green": 5,
       "red": 3
     },
-    "image": "./assets/cards/075.jpg"
+    "image": "./assets/cards/075.webp"
   },
   {
     "id": "076",
@@ -1195,7 +1195,7 @@ export const CARDS = [
     "cost": {
       "black": 7
     },
-    "image": "./assets/cards/076.jpg"
+    "image": "./assets/cards/076.webp"
   },
   {
     "id": "077",
@@ -1209,7 +1209,7 @@ export const CARDS = [
     "cost": {
       "white": 7
     },
-    "image": "./assets/cards/077.jpg"
+    "image": "./assets/cards/077.webp"
   },
   {
     "id": "078",
@@ -1223,7 +1223,7 @@ export const CARDS = [
     "cost": {
       "blue": 7
     },
-    "image": "./assets/cards/078.jpg"
+    "image": "./assets/cards/078.webp"
   },
   {
     "id": "079",
@@ -1237,7 +1237,7 @@ export const CARDS = [
     "cost": {
       "green": 7
     },
-    "image": "./assets/cards/079.jpg"
+    "image": "./assets/cards/079.webp"
   },
   {
     "id": "080",
@@ -1251,7 +1251,7 @@ export const CARDS = [
     "cost": {
       "red": 7
     },
-    "image": "./assets/cards/080.jpg"
+    "image": "./assets/cards/080.webp"
   },
   {
     "id": "081",
@@ -1267,7 +1267,7 @@ export const CARDS = [
       "red": 3,
       "black": 6
     },
-    "image": "./assets/cards/081.jpg"
+    "image": "./assets/cards/081.webp"
   },
   {
     "id": "082",
@@ -1283,7 +1283,7 @@ export const CARDS = [
       "blue": 3,
       "black": 3
     },
-    "image": "./assets/cards/082.jpg"
+    "image": "./assets/cards/082.webp"
   },
   {
     "id": "083",
@@ -1299,7 +1299,7 @@ export const CARDS = [
       "blue": 6,
       "green": 3
     },
-    "image": "./assets/cards/083.jpg"
+    "image": "./assets/cards/083.webp"
   },
   {
     "id": "084",
@@ -1315,7 +1315,7 @@ export const CARDS = [
       "green": 6,
       "red": 3
     },
-    "image": "./assets/cards/084.jpg"
+    "image": "./assets/cards/084.webp"
   },
   {
     "id": "085",
@@ -1331,7 +1331,7 @@ export const CARDS = [
       "red": 6,
       "black": 3
     },
-    "image": "./assets/cards/085.jpg"
+    "image": "./assets/cards/085.webp"
   },
   {
     "id": "086",
@@ -1346,7 +1346,7 @@ export const CARDS = [
       "white": 3,
       "black": 7
     },
-    "image": "./assets/cards/086.jpg"
+    "image": "./assets/cards/086.webp"
   },
   {
     "id": "087",
@@ -1361,7 +1361,7 @@ export const CARDS = [
       "white": 7,
       "blue": 3
     },
-    "image": "./assets/cards/087.jpg"
+    "image": "./assets/cards/087.webp"
   },
   {
     "id": "088",
@@ -1376,7 +1376,7 @@ export const CARDS = [
       "blue": 7,
       "green": 3
     },
-    "image": "./assets/cards/088.jpg"
+    "image": "./assets/cards/088.webp"
   },
   {
     "id": "089",
@@ -1391,7 +1391,7 @@ export const CARDS = [
       "green": 7,
       "red": 3
     },
-    "image": "./assets/cards/089.jpg"
+    "image": "./assets/cards/089.webp"
   },
   {
     "id": "090",
@@ -1406,7 +1406,7 @@ export const CARDS = [
       "red": 7,
       "black": 3
     },
-    "image": "./assets/cards/090.jpg"
+    "image": "./assets/cards/090.webp"
   }
 ];
 
@@ -1427,7 +1427,7 @@ export const ORIENT_CARDS = [
       "blue": 2,
       "red": 3
     },
-    "image": "./assets/cards/091.jpg"
+    "image": "./assets/cards/091.webp"
   },
   {
     "id": "092",
@@ -1445,7 +1445,7 @@ export const ORIENT_CARDS = [
       "white": 3,
       "red": 2
     },
-    "image": "./assets/cards/092.jpg"
+    "image": "./assets/cards/092.webp"
   },
   {
     "id": "093",
@@ -1463,7 +1463,7 @@ export const ORIENT_CARDS = [
       "blue": 3,
       "green": 2
     },
-    "image": "./assets/cards/093.jpg"
+    "image": "./assets/cards/093.webp"
   },
   {
     "id": "094",
@@ -1481,7 +1481,7 @@ export const ORIENT_CARDS = [
       "green": 3,
       "black": 2
     },
-    "image": "./assets/cards/094.jpg"
+    "image": "./assets/cards/094.webp"
   },
   {
     "id": "095",
@@ -1499,7 +1499,7 @@ export const ORIENT_CARDS = [
       "white": 2,
       "black": 3
     },
-    "image": "./assets/cards/095.jpg"
+    "image": "./assets/cards/095.webp"
   },
   {
     "id": "096",
@@ -1516,7 +1516,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "red": 3
     },
-    "image": "./assets/cards/096.jpg"
+    "image": "./assets/cards/096.webp"
   },
   {
     "id": "097",
@@ -1533,7 +1533,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "green": 3
     },
-    "image": "./assets/cards/097.jpg"
+    "image": "./assets/cards/097.webp"
   },
   {
     "id": "098",
@@ -1550,7 +1550,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "blue": 3
     },
-    "image": "./assets/cards/098.jpg"
+    "image": "./assets/cards/098.webp"
   },
   {
     "id": "099",
@@ -1567,7 +1567,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "white": 3
     },
-    "image": "./assets/cards/099.jpg"
+    "image": "./assets/cards/099.webp"
   },
   {
     "id": "100",
@@ -1584,7 +1584,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "black": 3
     },
-    "image": "./assets/cards/100.jpg"
+    "image": "./assets/cards/100.webp"
   },
   {
     "id": "101",
@@ -1602,7 +1602,7 @@ export const ORIENT_CARDS = [
       "white": 3,
       "black": 4
     },
-    "image": "./assets/cards/101.jpg"
+    "image": "./assets/cards/101.webp"
   },
   {
     "id": "102",
@@ -1620,7 +1620,7 @@ export const ORIENT_CARDS = [
       "blue": 4,
       "green": 3
     },
-    "image": "./assets/cards/102.jpg"
+    "image": "./assets/cards/102.webp"
   },
   {
     "id": "103",
@@ -1638,7 +1638,7 @@ export const ORIENT_CARDS = [
       "white": 4,
       "red": 3
     },
-    "image": "./assets/cards/103.jpg"
+    "image": "./assets/cards/103.webp"
   },
   {
     "id": "104",
@@ -1656,7 +1656,7 @@ export const ORIENT_CARDS = [
       "green": 4,
       "black": 3
     },
-    "image": "./assets/cards/104.jpg"
+    "image": "./assets/cards/104.webp"
   },
   {
     "id": "105",
@@ -1674,7 +1674,7 @@ export const ORIENT_CARDS = [
       "blue": 3,
       "red": 4
     },
-    "image": "./assets/cards/105.jpg"
+    "image": "./assets/cards/105.webp"
   },
   {
     "id": "106",
@@ -1694,7 +1694,7 @@ export const ORIENT_CARDS = [
       "red": 2,
       "black": 2
     },
-    "image": "./assets/cards/106.jpg"
+    "image": "./assets/cards/106.webp"
   },
   {
     "id": "107",
@@ -1714,7 +1714,7 @@ export const ORIENT_CARDS = [
       "red": 2,
       "black": 2
     },
-    "image": "./assets/cards/107.jpg"
+    "image": "./assets/cards/107.webp"
   },
   {
     "id": "108",
@@ -1734,7 +1734,7 @@ export const ORIENT_CARDS = [
       "green": 2,
       "black": 2
     },
-    "image": "./assets/cards/108.jpg"
+    "image": "./assets/cards/108.webp"
   },
   {
     "id": "109",
@@ -1753,7 +1753,7 @@ export const ORIENT_CARDS = [
       "red": 3,
       "black": 1
     },
-    "image": "./assets/cards/109.jpg"
+    "image": "./assets/cards/109.webp"
   },
   {
     "id": "110",
@@ -1772,7 +1772,7 @@ export const ORIENT_CARDS = [
       "blue": 3,
       "black": 1
     },
-    "image": "./assets/cards/110.jpg"
+    "image": "./assets/cards/110.webp"
   },
   {
     "id": "111",
@@ -1789,7 +1789,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "blue": 2
     },
-    "image": "./assets/cards/111.jpg"
+    "image": "./assets/cards/111.webp"
   },
   {
     "id": "112",
@@ -1806,7 +1806,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "red": 2
     },
-    "image": "./assets/cards/112.jpg"
+    "image": "./assets/cards/112.webp"
   },
   {
     "id": "113",
@@ -1823,7 +1823,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "green": 2
     },
-    "image": "./assets/cards/113.jpg"
+    "image": "./assets/cards/113.webp"
   },
   {
     "id": "114",
@@ -1840,7 +1840,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "black": 2
     },
-    "image": "./assets/cards/114.jpg"
+    "image": "./assets/cards/114.webp"
   },
   {
     "id": "115",
@@ -1857,7 +1857,7 @@ export const ORIENT_CARDS = [
     "cost": {
       "white": 2
     },
-    "image": "./assets/cards/115.jpg"
+    "image": "./assets/cards/115.webp"
   },
   {
     "id": "116",
@@ -1876,7 +1876,7 @@ export const ORIENT_CARDS = [
       "blue": 6,
       "green": 3
     },
-    "image": "./assets/cards/116.jpg"
+    "image": "./assets/cards/116.webp"
   },
   {
     "id": "117",
@@ -1895,7 +1895,7 @@ export const ORIENT_CARDS = [
       "green": 6,
       "red": 3
     },
-    "image": "./assets/cards/117.jpg"
+    "image": "./assets/cards/117.webp"
   },
   {
     "id": "118",
@@ -1914,7 +1914,7 @@ export const ORIENT_CARDS = [
       "red": 6,
       "black": 3
     },
-    "image": "./assets/cards/118.jpg"
+    "image": "./assets/cards/118.webp"
   },
   {
     "id": "119",
@@ -1933,7 +1933,7 @@ export const ORIENT_CARDS = [
       "red": 1,
       "black": 6
     },
-    "image": "./assets/cards/119.jpg"
+    "image": "./assets/cards/119.webp"
   },
   {
     "id": "120",
@@ -1952,7 +1952,7 @@ export const ORIENT_CARDS = [
       "blue": 3,
       "black": 1
     },
-    "image": "./assets/cards/120.jpg"
+    "image": "./assets/cards/120.webp"
   }
 ];
 
@@ -1968,7 +1968,7 @@ export const NOBLES = [
       "white": 4,
       "blue": 4
     },
-    "image": "./assets/nobles/20001.jpg"
+    "image": "./assets/nobles/20001.webp"
   },
   {
     "id": "20002",
@@ -1979,7 +1979,7 @@ export const NOBLES = [
       "blue": 4,
       "green": 4
     },
-    "image": "./assets/nobles/20002.jpg"
+    "image": "./assets/nobles/20002.webp"
   },
   {
     "id": "20003",
@@ -1990,7 +1990,7 @@ export const NOBLES = [
       "green": 4,
       "red": 4
     },
-    "image": "./assets/nobles/20003.jpg"
+    "image": "./assets/nobles/20003.webp"
   },
   {
     "id": "20004",
@@ -2001,7 +2001,7 @@ export const NOBLES = [
       "red": 4,
       "black": 4
     },
-    "image": "./assets/nobles/20004.jpg"
+    "image": "./assets/nobles/20004.webp"
   },
   {
     "id": "20005",
@@ -2012,7 +2012,7 @@ export const NOBLES = [
       "white": 4,
       "black": 4
     },
-    "image": "./assets/nobles/20005.jpg"
+    "image": "./assets/nobles/20005.webp"
   },
   {
     "id": "20006",
@@ -2024,7 +2024,7 @@ export const NOBLES = [
       "blue": 3,
       "black": 3
     },
-    "image": "./assets/nobles/20006.jpg"
+    "image": "./assets/nobles/20006.webp"
   },
   {
     "id": "20007",
@@ -2036,7 +2036,7 @@ export const NOBLES = [
       "blue": 3,
       "green": 3
     },
-    "image": "./assets/nobles/20007.jpg"
+    "image": "./assets/nobles/20007.webp"
   },
   {
     "id": "20008",
@@ -2048,7 +2048,7 @@ export const NOBLES = [
       "green": 3,
       "red": 3
     },
-    "image": "./assets/nobles/20008.jpg"
+    "image": "./assets/nobles/20008.webp"
   },
   {
     "id": "20009",
@@ -2060,7 +2060,7 @@ export const NOBLES = [
       "red": 3,
       "black": 3
     },
-    "image": "./assets/nobles/20009.jpg"
+    "image": "./assets/nobles/20009.webp"
   },
   {
     "id": "20010",
@@ -2072,7 +2072,7 @@ export const NOBLES = [
       "red": 3,
       "black": 3
     },
-    "image": "./assets/nobles/20010.jpg"
+    "image": "./assets/nobles/20010.webp"
   }
 ];
 
@@ -2087,7 +2087,7 @@ export const CITIES = [
       "black": 3
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40001.jpg"
+    "image": "./assets/cities/40001.webp"
   },
   {
     "id": "40002",
@@ -2099,7 +2099,7 @@ export const CITIES = [
       "blue": 4
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40002.jpg"
+    "image": "./assets/cities/40002.webp"
   },
   {
     "id": "40003",
@@ -2108,7 +2108,7 @@ export const CITIES = [
     "points": 17,
     "req": {},
     "sameColorReq": 0,
-    "image": "./assets/cities/40003.jpg"
+    "image": "./assets/cities/40003.webp"
   },
   {
     "id": "40004",
@@ -2120,7 +2120,7 @@ export const CITIES = [
       "black": 4
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40004.jpg"
+    "image": "./assets/cities/40004.webp"
   },
   {
     "id": "40005",
@@ -2132,7 +2132,7 @@ export const CITIES = [
       "red": 3
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40005.jpg"
+    "image": "./assets/cities/40005.webp"
   },
   {
     "id": "40006",
@@ -2147,7 +2147,7 @@ export const CITIES = [
       "black": 1
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40006.jpg"
+    "image": "./assets/cities/40006.webp"
   },
   {
     "id": "40007",
@@ -2161,7 +2161,7 @@ export const CITIES = [
       "black": 3
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40007.jpg"
+    "image": "./assets/cities/40007.webp"
   },
   {
     "id": "40008",
@@ -2170,7 +2170,7 @@ export const CITIES = [
     "points": 12,
     "req": {},
     "sameColorReq": 6,
-    "image": "./assets/cities/40008.jpg"
+    "image": "./assets/cities/40008.webp"
   },
   {
     "id": "40009",
@@ -2181,7 +2181,7 @@ export const CITIES = [
       "green": 4
     },
     "sameColorReq": 4,
-    "image": "./assets/cities/40009.jpg"
+    "image": "./assets/cities/40009.webp"
   },
   {
     "id": "40010",
@@ -2196,7 +2196,7 @@ export const CITIES = [
       "black": 2
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40010.jpg"
+    "image": "./assets/cities/40010.webp"
   },
   {
     "id": "40011",
@@ -2210,7 +2210,7 @@ export const CITIES = [
       "black": 3
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40011.jpg"
+    "image": "./assets/cities/40011.webp"
   },
   {
     "id": "40012",
@@ -2219,7 +2219,7 @@ export const CITIES = [
     "points": 15,
     "req": {},
     "sameColorReq": 5,
-    "image": "./assets/cities/40012.jpg"
+    "image": "./assets/cities/40012.webp"
   },
   {
     "id": "40013",
@@ -2231,7 +2231,7 @@ export const CITIES = [
       "green": 4
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40013.jpg"
+    "image": "./assets/cities/40013.webp"
   },
   {
     "id": "40014",
@@ -2246,7 +2246,7 @@ export const CITIES = [
       "black": 2
     },
     "sameColorReq": 0,
-    "image": "./assets/cities/40014.jpg"
+    "image": "./assets/cities/40014.webp"
   }
 ];
 
@@ -2261,7 +2261,7 @@ export const TRADING_POSTS = [
     },
     "requiresNoble": false,
     "desc": "每次购买发展卡后，可从银行免费额外拿取 1 枚宝石筹码",
-    "image": "./assets/trading-posts/power-extra-after-buy.png"
+    "image": "./assets/trading-posts/power-extra-after-buy.webp"
   },
   {
     "id": "extra-after-same",
@@ -2272,7 +2272,7 @@ export const TRADING_POSTS = [
     },
     "requiresNoble": false,
     "desc": "每次拿取 2 枚同色宝石后，可额外拿取 1 枚其他颜色的宝石筹码",
-    "image": "./assets/trading-posts/power-extra-after-same.png"
+    "image": "./assets/trading-posts/power-extra-after-same.webp"
   },
   {
     "id": "double-gold",
@@ -2284,7 +2284,7 @@ export const TRADING_POSTS = [
     },
     "requiresNoble": false,
     "desc": "购买发展卡时，每枚黄金筹码可抵扣 2 枚同色宝石",
-    "image": "./assets/trading-posts/power-double-gold.png"
+    "image": "./assets/trading-posts/power-double-gold.webp"
   },
   {
     "id": "five-points",
@@ -2295,7 +2295,7 @@ export const TRADING_POSTS = [
     },
     "requiresNoble": true,
     "desc": "拥有 5 个祖母绿加成与 1 位贵族（城市模式仅需 5 祖母绿），立即获得 +5 声望",
-    "image": "./assets/trading-posts/power-five-points.png"
+    "image": "./assets/trading-posts/power-five-points.webp"
   },
   {
     "id": "points-per-coa",
@@ -2306,7 +2306,7 @@ export const TRADING_POSTS = [
     },
     "requiresNoble": false,
     "desc": "你每解锁 1 个贸易站纹章（含本项），额外获得 +1 声望",
-    "image": "./assets/trading-posts/power-points-per-coa.png"
+    "image": "./assets/trading-posts/power-points-per-coa.webp"
   }
 ];
 
@@ -2314,21 +2314,21 @@ export const COAT_OF_ARMS = [
   {
     "id": "red",
     "nameZh": "红狮徽章",
-    "image": "./assets/trading-posts/coa-red.png"
+    "image": "./assets/trading-posts/coa-red.webp"
   },
   {
     "id": "blue",
     "nameZh": "蓝鸢徽章",
-    "image": "./assets/trading-posts/coa-blue.png"
+    "image": "./assets/trading-posts/coa-blue.webp"
   },
   {
     "id": "yellow",
     "nameZh": "金鹰徽章",
-    "image": "./assets/trading-posts/coa-yellow.png"
+    "image": "./assets/trading-posts/coa-yellow.webp"
   },
   {
     "id": "black",
     "nameZh": "黑曜徽章",
-    "image": "./assets/trading-posts/coa-black.png"
+    "image": "./assets/trading-posts/coa-black.webp"
   }
 ];

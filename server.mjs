@@ -20,6 +20,7 @@ const roomLimit = 200;
 const MEDIA = {
   html: 'text/html; charset=utf-8',
   css: 'text/css; charset=utf-8',
+  js: 'text/javascript; charset=utf-8',
   mjs: 'text/javascript; charset=utf-8',
   png: 'image/png',
   jpg: 'image/jpeg',
@@ -29,7 +30,7 @@ const MEDIA = {
 };
 
 const SAFE_PATH_RE =
-  /^(?:index\.html|style\.css|(?:app|audio|qr|online|i18n)\.mjs|engine\/[a-z]+\.mjs|assets\/(?:favicon\.png|title\.jpg|(?:cards|nobles|cities|trading-posts|tokens|backs)\/[A-Za-z0-9_-]+\.(?:jpg|png|webp)))$/;
+  /^(?:index\.html|style\.css|sw\.js|(?:app|audio|qr|online|i18n|preloader)\.mjs|engine\/[a-z]+\.mjs|assets\/(?:favicon\.png|title\.(?:jpg|webp)|(?:cards|nobles|cities|trading-posts|tokens|backs)\/[A-Za-z0-9_-]+\.(?:jpg|png|webp)))$/;
 
 function json(res, code, data) {
   res.writeHead(code, {

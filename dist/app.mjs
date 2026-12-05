@@ -58,6 +58,14 @@ import {
   tpDesc,
   tpName,
 } from './i18n.mjs';
+import {
+  collectTableAssets,
+  collectWarmupAssets,
+  isAssetLoaded,
+  preloadBatch,
+  registerAssetServiceWorker,
+  startBackgroundWarmup,
+} from './preloader.mjs';
 
 const SAVE_KEY = 'splendor.original.save.v2';
 const META_KEY = 'splendor.meta.v1';
@@ -133,6 +141,64 @@ let cloudSyncedUserId = '';
 let cloudSaveTimer = null;
 let lastVictorySummary = null;
 let matchAwardedKey = '';
+let loaderAbort = null;
+
+async function ensureTableReady(state) {
+  if (!state) return;
+  const urls = collectTableAssets(state);
+  const missing = urls.filter((u) => !isAssetLoaded(u));
+  if (missing.length === 0) {
+    startBackgroundWarmup(collectWarmupAssets(state));
+    return;
+  }
+
+  const overlay = $('table-loader');
+  const titleEl = $('loader-title');
+  const subEl = $('loader-sub');
+  const fillEl = $('loader-fill');
+  const countEl = $('loader-count');
+  const pctEl = $('loader-pct');
+  const skipBtn = $('loader-skip');
+
+  if (loaderAbort) loaderAbort.abort();
+  loaderAbort = new AbortController();
+  const { signal } = loaderAbort;
+
+  if (titleEl) titleEl.textContent = t('loaderTitle');
+  if (subEl) subEl.textContent = t('loaderSub');
+  if (skipBtn) {
+    skipBtn.textContent = t('loaderSkip');
+    skipBtn.hidden = true;
+  }
+  if (fillEl) fillEl.style.width = '0%';
+  if (countEl) countEl.textContent = `0 / ${urls.length}`;
+  if (pctEl) pctEl.textContent = '0%';
+  if (overlay) overlay.hidden = false;
+
+  const skipTimer = setTimeout(() => {
+    if (skipBtn && !signal.aborted) skipBtn.hidden = false;
+  }, 2400);
+
+  try {
+    await preloadBatch(urls, {
+      concurrency: 6,
+      timeoutMs: 7000,
+      signal,
+      onProgress(done, total) {
+        const pct = total > 0 ? Math.round((done / total) * 100) : 100;
+        if (fillEl) fillEl.style.width = `${pct}%`;
+        if (countEl) countEl.textContent = `${done} / ${total}`;
+        if (pctEl) pctEl.textContent = `${pct}%`;
+      },
+    });
+  } finally {
+    clearTimeout(skipTimer);
+    if (overlay) overlay.hidden = true;
+    if (loaderAbort?.signal === signal) loaderAbort = null;
+  }
+
+  startBackgroundWarmup(collectWarmupAssets(state));
+}
 
 function saveMeta() {
   try {
@@ -510,7 +576,7 @@ function randomSeed() {
   }
 }
 
-function startLocalGame(playerConfigs, expansions, { shufflePlayers = ui.setupConfig.randomOrder } = {}) {
+async function startLocalGame(playerConfigs, expansions, { shufflePlayers = ui.setupConfig.randomOrder } = {}) {
   stopOnlinePolling();
   clearAiTimer();
   closeModal();
@@ -522,6 +588,7 @@ function startLocalGame(playerConfigs, expansions, { shufflePlayers = ui.setupCo
   ui.history = [];
   ui.selectedGems = [];
   saveLocalGame();
+  await ensureTableReady(ui.state);
   setScreen('game');
 }
 
@@ -747,7 +814,13 @@ function applyOnlineRoomUpdate(room, { soundAction = null, prevNobles = 0, actor
       sound.playChip();
     }
     if (ui.screen !== 'game' && ui.screen !== 'codex') {
-      setScreen('game');
+      void ensureTableReady(ui.state).then(() => {
+        if (ui.mode === 'online' && ui.state) {
+          setScreen('game');
+          if (ui.state.phase !== prevPhase || isMyTurn()) checkAutoFollowupModals();
+        }
+      });
+      return;
     } else if (ui.screen === 'game') {
       renderGame();
     }
@@ -2311,11 +2384,16 @@ document.addEventListener('click', async (e) => {
         ui.state = saved.state;
         ui.history = [];
         ui.selectedGems = [];
+        await ensureTableReady(ui.state);
         setScreen('game');
         checkAutoFollowupModals();
       }
       break;
     }
+    case 'skip-loader':
+      if (loaderAbort) loaderAbort.abort();
+      if ($('table-loader')) $('table-loader').hidden = true;
+      break;
     case 'codex':
       closeModal();
       setScreen('codex');
@@ -2711,6 +2789,7 @@ document.addEventListener('change', async (e) => {
 // BOOTSTRAP
 // ==========================================
 async function init() {
+  registerAssetServiceWorker();
   applyStaticI18n();
   $('btn-sfx').textContent = sound.enabled ? '🔊' : '🔇';
   $('btn-sfx').setAttribute('aria-pressed', String(sound.enabled));
@@ -2755,6 +2834,9 @@ async function init() {
   }
 
   setScreen('home');
+  setTimeout(() => {
+    if (ui.screen === 'home') startBackgroundWarmup(collectWarmupAssets(null));
+  }, 1200);
 }
 
 init();

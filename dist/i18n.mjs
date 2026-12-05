@@ -327,6 +327,9 @@ const DICT = {
     pointsSynced: '✓ 已入账 +{awarded} 积分（会员总积分：🪙 {total}）',
     pointsCapped: '✓ 已入账 +{awarded} 积分（已达今日对局上限，会员总积分：🪙 {total}）',
     pointsGuest: '🪙 游客已暂存 +{awarded} 积分（暂存总计 {total}，登录会员即可永久合并并兑换头像框！）',
+    loaderTitle: '正在摆牌桌…',
+    loaderSub: '预加载本局原版卡牌与宝石素材，完成后自动进入',
+    loaderSkip: '直接进入',
   },
   en: {
     pageTitle: 'Splendor · Original & Expansions',
@@ -535,6 +538,9 @@ const DICT = {
     pointsSynced: '✓ Awarded +{awarded} pts (Balance: 🪙 {total})',
     pointsCapped: '✓ Awarded +{awarded} pts (Daily game cap reached · Balance: 🪙 {total})',
     pointsGuest: '🪙 Saved +{awarded} guest pts (Guest total: {total} · Sign in to keep & unlock frames!)',
+    loaderTitle: 'Setting up the table…',
+    loaderSub: 'Preloading authentic cards, nobles & gem assets',
+    loaderSkip: 'Enter Now',
   },
 };
 

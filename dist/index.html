@@ -65,11 +65,11 @@
       </div>
       <div class="hero-visual">
         <div class="hero-art-frame">
-          <img src="./assets/title.jpg" alt="Splendor 原版封面插画" class="hero-cover">
+          <img src="./assets/title.webp" alt="Splendor 原版封面插画" class="hero-cover">
           <div class="hero-floating-nobles" aria-hidden="true">
-            <img src="./assets/nobles/20008.jpg" alt="">
-            <img src="./assets/nobles/20002.jpg" alt="">
-            <img src="./assets/nobles/20004.jpg" alt="">
+            <img src="./assets/nobles/20008.webp" alt="">
+            <img src="./assets/nobles/20002.webp" alt="">
+            <img src="./assets/nobles/20004.webp" alt="">
           </div>
         </div>
       </div>
@@ -187,6 +187,21 @@
     </div>
     <div id="codex-grid" class="codex-grid"></div>
   </main>
+
+  <!-- TABLE ASSET LOADER OVERLAY -->
+  <div id="table-loader" class="table-loader" hidden role="status" aria-live="polite">
+    <div class="loader-card">
+      <div class="loader-gem" aria-hidden="true">💎</div>
+      <h2 id="loader-title">正在摆牌桌…</h2>
+      <p id="loader-sub">预加载本局原版卡牌与宝石素材，完成后自动进入</p>
+      <div class="loader-bar"><div id="loader-fill" class="loader-fill"></div></div>
+      <div class="loader-meta">
+        <span id="loader-count">0 / 0</span>
+        <span id="loader-pct">0%</span>
+      </div>
+      <button type="button" id="loader-skip" class="btn btn-sm btn-ghost" data-action="skip-loader" hidden>直接进入</button>
+    </div>
+  </div>
 
   <!-- MODAL DIALOG -->
   <dialog id="modal" class="modal" aria-modal="true"></dialog>
