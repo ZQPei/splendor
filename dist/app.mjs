@@ -395,8 +395,6 @@ function applyStaticI18n() {
   if (setupBtn) setupBtn.textContent = t('btnSetup');
   const onlineBtn = document.querySelector('#screen-home [data-action="online"]');
   if (onlineBtn) onlineBtn.textContent = t('btnOnline');
-  const quickBtn = document.querySelector('#screen-home [data-action="quick-ai"]');
-  if (quickBtn) quickBtn.textContent = t('btnQuickAi');
   const codexBtn = document.querySelector('#screen-home [data-action="codex"]');
   if (codexBtn) codexBtn.textContent = t('btnCodex');
 
@@ -2365,15 +2363,6 @@ document.addEventListener('click', async (e) => {
       break;
     case 'setup':
       openSetupModal();
-      break;
-    case 'quick-ai':
-      startLocalGame(
-        [
-          { name: defaultHumanName(), isAI: false },
-          { name: isEn() ? 'Medici Master' : '文艺复兴大师', isAI: true, difficulty: 'master' },
-        ],
-        ui.setupConfig.expansions,
-      );
       break;
     case 'continue': {
       const saved = loadSavedGame();
