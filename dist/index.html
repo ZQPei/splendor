@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="room-server" content="">
+  <meta name="theme-color" content="#0d1b17">
+  <meta name="description" content="原版《璀璨宝石（Splendor）》非盈利网页桌游，内置基础版与东方/城市/贸易站三大官方扩展原版素材，支持单人 AI、同屏热座与 2–4 人实时联机。">
+  <title>璀璨宝石 · Splendor 原版与全扩展</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button type="button" class="brand" data-action="home" aria-label="返回主菜单">
+          <img class="brand-icon" src="./assets/favicon.png" alt="">
+          <span class="brand-text">
+            <strong id="brand-title-el">璀璨宝石 <em>Splendor</em></strong>
+            <small id="brand-sub-el">2014 原版 · 东方 · 城市 · 贸易站 · 联机</small>
+          </span>
+        </button>
+      </div>
+
+      <nav class="topbar-nav" aria-label="游戏导航">
+        <button type="button" class="nav-btn desktop-nav-item" data-action="online-room-info" id="btn-room-info" hidden>房间邀请</button>
+        <button type="button" class="nav-btn primary-nav desktop-nav-item" data-action="setup" id="nav-setup-btn">新对局</button>
+        <button type="button" class="member-bar-btn desktop-nav-item" data-action="member" id="splendor-member-btn" title="桌游小馆会员与积分商城">👤 游客</button>
+        <button type="button" class="nav-btn icon-btn lang-btn" data-action="toggle-lang" id="btn-lang" title="Switch Language / 切换语言">EN</button>
+        <button type="button" class="nav-btn icon-btn" data-action="toggle-sfx" id="btn-sfx" title="开关音效" aria-pressed="true">🔊</button>
+        <button type="button" class="nav-btn icon-btn menu-btn" data-action="open-menu" id="btn-menu" aria-label="打开游戏菜单" title="菜单（图鉴 / 规则 / 联机 / 会员）">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <main id="screen-home" class="screen home-screen">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <p class="hero-kicker">RENAISSANCE GEM TRADE · ORIGINAL + CITIES OF SPLENDOR</p>
+        <h1 class="hero-title">璀璨宝石</h1>
+        <p class="hero-subtitle">Splendor 原版 &amp; 三大官方扩展</p>
+        <p class="hero-desc">
+          完整收录 2014 原版 <strong>90 张发展卡</strong> + <strong>10 位贵族</strong>，并支持自由组合开启
+          <strong>东方扩展（30 张东方卡）</strong>、<strong>城市扩展（14 座城市）</strong>与<strong>贸易站扩展（5 项家族纹章技能）</strong>。
+          支持单人三档 AI、本地同屏热座与 <strong>2–4 人扫码/链接实时联机</strong>。
+        </p>
+        <div class="hero-actions">
+          <button type="button" id="btn-continue" class="btn btn-gold" data-action="continue" hidden>继续上次对局</button>
+          <button type="button" class="btn btn-primary" data-action="setup">单机 / 同屏开局</button>
+          <button type="button" class="btn btn-gold" data-action="online">好友联机对战</button>
+          <button type="button" class="btn btn-ghost" data-action="quick-ai">快速 1v1 大师 AI</button>
+          <button type="button" class="btn btn-ghost" data-action="codex">原版全图鉴 (149)</button>
+        </div>
+        <p id="home-save-info" class="home-save-info" hidden></p>
+        <ul class="hero-features">
+          <li><span>✦</span>100% 原版 120 张发展卡 + 10 贵族 + 14 城市 + 5 贸易站高清素材</li>
+          <li><span>✦</span>支持 2–4 人局：入门 / 标准 / 大师三档 AI、同屏热座与实时联机</li>
+          <li><span>✦</span>三大官方扩展可单独或任意组合开启，规则严格还原</li>
+        </ul>
+        <p class="legal-note">
+          非盈利个人学习与本地娱乐项目，仅供离线与好友联机游玩。原作《Splendor》及《Cities of Splendor》版权归 Space Cowboys / Asmodee 及设计师 Marc André 所有。
+        </p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-art-frame">
+          <img src="./assets/title.jpg" alt="Splendor 原版封面插画" class="hero-cover">
+          <div class="hero-floating-nobles" aria-hidden="true">
+            <img src="./assets/nobles/20008.jpg" alt="">
+            <img src="./assets/nobles/20002.jpg" alt="">
+            <img src="./assets/nobles/20004.jpg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ONLINE LOBBY SCREEN -->
+  <main id="screen-online" class="screen online-screen" hidden>
+    <div id="online-panel" class="panel online-shell"></div>
+  </main>
+
+  <!-- GAME TABLE SCREEN -->
+  <main id="screen-game" class="screen game-screen" hidden>
+    <div id="banner-alert" class="banner-alert" role="status" hidden></div>
+
+    <div class="table-grid">
+      <!-- LEFT: NOBLES/CITIES + TRADING POSTS + 3-TIER MARKET -->
+      <section class="board-column" aria-label="桌面牌市与目标">
+        <section class="nobles-strip panel">
+          <div class="section-head">
+            <h2 id="goals-title">贵族板块 <small>满足永久宝石加成自动拜访 · +3 声望</small></h2>
+            <span id="nobles-count" class="pill"></span>
+          </div>
+          <div id="nobles-row" class="nobles-row"></div>
+        </section>
+
+        <section id="trading-posts-panel" class="trading-posts-panel panel" hidden aria-label="皇家贸易站技能">
+          <div class="section-head">
+            <h2>贸易站扩展 <small>满足永久宝石加成自动放置家族纹章并永久激活技能</small></h2>
+            <span class="pill">5 项特权</span>
+          </div>
+          <div id="trading-posts-row" class="trading-posts-row"></div>
+        </section>
+
+        <section class="market-board panel" aria-label="发展卡市场">
+          <div class="section-head">
+            <h2>发展卡市场 <small id="market-sub">点击卡牌查看详情、购买或保留 · 点击牌库顶可盲保留</small></h2>
+            <span id="market-hint" class="pill"></span>
+          </div>
+          <div id="market-rows" class="market-rows"></div>
+        </section>
+      </section>
+
+      <!-- RIGHT: TURN BAR + GEM BANK + PLAYERS + RESERVED + LOG -->
+      <aside class="side-column" aria-label="宝石筹码与玩家面板">
+        <div class="turn-bar panel">
+          <div id="topbar-turn" class="topbar-turn" hidden></div>
+          <button type="button" class="nav-btn undo-btn" data-action="undo" id="btn-undo" data-game-only hidden title="撤销上一步操作">撤销</button>
+        </div>
+
+        <section class="bank-panel panel" aria-label="公共宝石筹码池">
+          <div class="section-head">
+            <h2>宝石银行</h2>
+            <span id="bank-hint" class="pill">选 3 色不同 或 同色×2</span>
+          </div>
+          <div id="gem-bank" class="gem-bank"></div>
+          <div id="gem-tray" class="gem-tray"></div>
+        </section>
+
+        <section class="players-panel panel" aria-label="玩家状态">
+          <div class="section-head">
+            <h2>珠宝商席位</h2>
+            <span id="round-pill" class="pill"></span>
+          </div>
+          <div id="players-list" class="players-list"></div>
+        </section>
+
+        <section class="reserved-panel panel" aria-label="当前玩家保留区">
+          <div class="section-head">
+            <h2 id="reserved-title">我的保留区</h2>
+            <span id="reserved-count" class="pill">0 / 3</span>
+          </div>
+          <div id="reserved-cards" class="reserved-cards"></div>
+        </section>
+
+        <section class="log-panel panel" aria-label="对局记录">
+          <div class="section-head">
+            <h2>对局记录</h2>
+            <span id="log-count" class="pill"></span>
+          </div>
+          <ol id="action-log" class="action-log"></ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- CODEX SCREEN -->
+  <main id="screen-codex" class="screen codex-screen" hidden>
+    <div class="codex-header panel">
+      <div>
+        <h1>原版卡牌与全扩展图鉴</h1>
+        <p>完整收录 90 张基础发展卡、30 张东方发展卡、10 位贵族、14 座城市与 5 项贸易站技能。</p>
+      </div>
+      <div class="codex-controls">
+        <div class="filter-group" id="codex-tier-filters">
+          <button type="button" class="filter-btn active" data-codex-tier="all">全部 (149)</button>
+          <button type="button" class="filter-btn" data-codex-tier="nobles">贵族 (10)</button>
+          <button type="button" class="filter-btn" data-codex-tier="cities">城市 (14)</button>
+          <button type="button" class="filter-btn" data-codex-tier="tp">贸易站 (5)</button>
+          <button type="button" class="filter-btn" data-codex-tier="orient">东方卡 (30)</button>
+          <button type="button" class="filter-btn" data-codex-tier="3">基础 III (20)</button>
+          <button type="button" class="filter-btn" data-codex-tier="2">基础 II (30)</button>
+          <button type="button" class="filter-btn" data-codex-tier="1">基础 I (40)</button>
+        </div>
+        <div class="filter-group" id="codex-color-filters">
+          <button type="button" class="filter-btn active" data-codex-color="all">全部宝石</button>
+          <button type="button" class="filter-btn" data-codex-color="white">钻石</button>
+          <button type="button" class="filter-btn" data-codex-color="blue">蓝宝石</button>
+          <button type="button" class="filter-btn" data-codex-color="green">祖母绿</button>
+          <button type="button" class="filter-btn" data-codex-color="red">红宝石</button>
+          <button type="button" class="filter-btn" data-codex-color="black">玛瑙</button>
+        </div>
+        <button type="button" class="btn btn-ghost" data-action="codex-back">← 返回</button>
+      </div>
+    </div>
+    <div id="codex-grid" class="codex-grid"></div>
+  </main>
+
+  <!-- MODAL DIALOG -->
+  <dialog id="modal" class="modal" aria-modal="true"></dialog>
+
+  <script src="../member-sdk.js?v=4"></script>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
